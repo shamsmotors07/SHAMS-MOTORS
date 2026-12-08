@@ -1,0 +1,1 @@
+VITE_SUPABASE_ANON_KEY=sb_publishable_AAPKI_ASLI_KEY
