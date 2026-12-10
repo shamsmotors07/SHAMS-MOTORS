@@ -816,6 +816,24 @@ function App() {
                                                 CALL SELLER: {vehicle.phone}
                                             </a>
 
+                                            <a
+                                                href={`https://wa.me/91${String(vehicle.phone || '').replace(/\D/g, '').replace(/^91/, '')}?text=${encodeURIComponent(`Hello, I am interested in your ${vehicle.model}.`)}`}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                style={{
+                                                    display: 'block',
+                                                    background: '#25D366',
+                                                    color: 'white',
+                                                    padding: '12px',
+                                                    textAlign: 'center',
+                                                    textDecoration: 'none',
+                                                    borderRadius: '7px',
+                                                    marginTop: '10px'
+                                                }}
+                                            >
+                                                💬 CHAT ON WHATSAPP
+                                            </a>
+
                                             {session?.user?.id === vehicle.user_id && (
                                                 <button
                                                     onClick={() => deleteVehicle(vehicle)}
